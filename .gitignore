@@ -1,2 +1,3 @@
-out/
+# generated output and the transcript bundle stay out of git
 transcripts.tar.gz
+out/
